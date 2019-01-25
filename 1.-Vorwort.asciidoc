@@ -1,4 +1,4 @@
-#### 1.Vorwort
+#### 1. Vorwort
 
 Im Rahmen des Moduls Web basierte Anwendungen 1 im Wintersemester 2019 unter der Leitung von Herr Prof. Christian Noss, sollte man nach Teilnahme am Modul, in kleineren Gruppen, eine Challenge vorbereiten.
 Das zu erarbeitende Thema, an die sich jeder gerichtet hat, wurde vom Professor vorgegeben.
